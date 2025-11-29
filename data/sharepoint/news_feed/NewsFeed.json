@@ -1,0 +1,41 @@
+{
+  "generated": "2025-11-28T07:10:48.708062",
+  "items": [
+    {
+      "source": "TechDaily",
+      "headline": "Client X expands cloud services to EMEA region",
+      "date": "2025-11-26",
+      "link": "https://example.com/news/client-x-cloud-expansion",
+      "impact": "Positive",
+      "tags": [
+        "ClientX",
+        "Cloud",
+        "Expansion"
+      ]
+    },
+    {
+      "source": "RegWatch",
+      "headline": "AI Act compliance deadlines approaching for financial firms",
+      "date": "2025-11-25",
+      "link": "https://example.com/regulations/ai-act-deadlines",
+      "impact": "High",
+      "tags": [
+        "AI Act",
+        "Compliance",
+        "Financial Services"
+      ]
+    },
+    {
+      "source": "ESG Insights",
+      "headline": "New ESG disclosure standards effective Q1 2026",
+      "date": "2025-11-24",
+      "link": "https://example.com/esg/new-disclosure-standards",
+      "impact": "Medium",
+      "tags": [
+        "ESG",
+        "Regulation",
+        "Sustainability"
+      ]
+    }
+  ]
+}

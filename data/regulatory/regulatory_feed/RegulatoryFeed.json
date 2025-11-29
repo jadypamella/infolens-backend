@@ -1,0 +1,19 @@
+{
+  "generated": "2025-11-28T07:12:45.801044",
+  "updates": [
+    {
+      "regulation": "AI Act",
+      "deadline": "2026-03-31",
+      "impact": "High",
+      "summary": "Financial firms must comply with transparency and risk controls for AI systems.",
+      "link": "https://example.com/regulations/ai-act"
+    },
+    {
+      "regulation": "CSRD",
+      "deadline": "2026-01-15",
+      "impact": "Medium",
+      "summary": "Corporate Sustainability Reporting Directive requires expanded ESG disclosures.",
+      "link": "https://example.com/regulations/csrd"
+    }
+  ]
+}

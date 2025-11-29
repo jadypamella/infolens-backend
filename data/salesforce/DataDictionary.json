@@ -1,0 +1,50 @@
+{
+  "Accounts.csv": {
+    "AccountId": "Primary key for account",
+    "AccountName": "Synthetic client name",
+    "Industry": "Client industry",
+    "Region": "Operating region",
+    "PrimaryContactId": "FK -> Contacts.ContactId",
+    "Website": "Synthetic website",
+    "LastNewsMention": "ISO date for last news mention",
+    "ESGDisclosureStatus": "Published/In progress/Not started"
+  },
+  "Contacts.csv": {
+    "ContactId": "Primary key for contact",
+    "FirstName": "Given name (synthetic)",
+    "LastName": "Family name (synthetic)",
+    "Email": "Contact email (synthetic domain)",
+    "Phone": "E.164-like format",
+    "Title": "Role at client",
+    "AccountId": "FK -> Accounts.AccountId",
+    "OptInMarketing": "Yes/No",
+    "PreferredLanguage": "en/sv/de"
+  },
+  "Opportunities.csv": {
+    "OpportunityId": "Primary key",
+    "AccountId": "FK -> Accounts.AccountId",
+    "Name": "Product/service + account",
+    "StageName": "Target/Interact/Propose/Close/Closed Won/Closed Lost",
+    "CloseDate": "ISO date",
+    "Amount": "SEK value",
+    "Currency": "SEK",
+    "PrimaryContactId": "FK -> Contacts.ContactId",
+    "EconomicBuyer": "Yes/No",
+    "Probability": "0-100 derived from stage"
+  },
+  "Activities.csv": {
+    "ActivityId": "Primary key",
+    "OpportunityId": "FK -> Opportunities.OpportunityId",
+    "Type": "Call/Meeting/Task",
+    "Subject": "Short description",
+    "Owner": "Synthetic user",
+    "Timestamp": "ISO timestamp",
+    "Status": "Open/Completed",
+    "Notes": "Free text"
+  },
+  "ChatterPosts.json": {
+    "recordType": "Salesforce object type",
+    "recordId": "ID of the record the posts attach to",
+    "posts": "Array of post objects with author/timestamp/text"
+  }
+}

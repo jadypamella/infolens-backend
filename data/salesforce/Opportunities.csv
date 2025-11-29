@@ -1,0 +1,26 @@
+OpportunityId,AccountId,Name,StageName,CloseDate,Amount,Currency,PrimaryContactId,EconomicBuyer,Probability
+OPP-3000,ACC-1000,Tax Consulting – ClientCo A,Close,2025-12-09,25000,SEK,CON-2000,Yes,75
+OPP-3001,ACC-1000,ESG & Sustainability – ClientCo A,Closed Lost,2025-09-27,300000,SEK,CON-2000,No,0
+OPP-3002,ACC-1000,AI Enablement – ClientCo A,Closed Won,2025-10-18,300000,SEK,CON-2000,Yes,100
+OPP-3003,ACC-1001,Cloud Transformation – ClientCo B,Closed Lost,2025-10-18,25000,SEK,CON-2001,Yes,0
+OPP-3004,ACC-1001,Risk Advisory – ClientCo B,Propose,2025-12-17,300000,SEK,CON-2001,No,50
+OPP-3005,ACC-1001,Cloud Transformation – ClientCo B,Closed Won,2025-10-11,50000,SEK,CON-2001,Yes,100
+OPP-3006,ACC-1002,Risk Advisory – ClientCo C,Propose,2025-11-02,50000,SEK,CON-2002,No,50
+OPP-3009,ACC-1003,Tax Consulting – ClientCo D,Target,2025-11-11,25000,SEK,CON-2003,Yes,10
+OPP-3010,ACC-1003,ESG & Sustainability – ClientCo D,Interact,2025-12-03,600000,SEK,CON-2003,Yes,25
+OPP-3012,ACC-1004,AI Enablement – ClientCo E,Interact,2025-10-15,50000,SEK,CON-2004,Yes,25
+OPP-3013,ACC-1004,Tax Consulting – ClientCo E,Propose,2025-10-19,600000,SEK,CON-2004,Yes,50
+OPP-3014,ACC-1004,Cloud Transformation – ClientCo E,Closed Lost,2025-11-29,120000,SEK,CON-2004,No,0
+OPP-3015,ACC-1005,Risk Advisory – ClientCo F,Close,2025-11-21,25000,SEK,CON-2005,No,75
+OPP-3016,ACC-1005,AI Enablement – ClientCo F,Target,2025-10-13,600000,SEK,CON-2005,Yes,10
+OPP-3017,ACC-1005,Tax Consulting – ClientCo F,Target,2025-09-22,25000,SEK,CON-2005,Yes,10
+OPP-3018,ACC-1006,Cloud Transformation – ClientCo G,Propose,2025-10-19,25000,SEK,CON-2006,No,50
+OPP-3021,ACC-1007,ESG & Sustainability – ClientCo H,Closed Won,2025-11-01,50000,SEK,CON-2007,Yes,100
+OPP-3024,ACC-1008,ESG & Sustainability – ClientCo I,Close,2025-12-02,50000,SEK,CON-2008,No,75
+OPP-3025,ACC-1008,Risk Advisory – ClientCo I,Close,2025-10-13,300000,SEK,CON-2008,Yes,75
+OPP-3027,ACC-1009,Tax Consulting – ClientCo J,Closed Lost,2025-12-10,120000,SEK,CON-2009,Yes,0
+OPP-3028,ACC-1009,Tax Consulting – ClientCo J,Closed Won,2025-12-18,300000,SEK,CON-2009,No,100
+OPP-3030,ACC-1010,Risk Advisory – ClientCo K,Interact,2025-11-17,25000,SEK,CON-2010,Yes,25
+OPP-3031,ACC-1010,Tax Consulting – ClientCo K,Closed Lost,2025-12-12,600000,SEK,CON-2010,Yes,0
+OPP-3033,ACC-1011,Risk Advisory – ClientCo L,Close,2025-12-06,300000,SEK,CON-2011,Yes,75
+OPP-3034,ACC-1011,ESG & Sustainability – ClientCo L,Close,2025-11-05,25000,SEK,CON-2011,No,75

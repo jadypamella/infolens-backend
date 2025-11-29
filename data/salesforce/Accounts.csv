@@ -1,0 +1,13 @@
+AccountId,AccountName,Industry,Region,PrimaryContactId,Website,LastNewsMention,ESGDisclosureStatus
+ACC-1000,ClientCo A,Manufacturing,EMEA,CON-2000,https://www.clientcoa.com,2025-11-26,Not started
+ACC-1001,ClientCo B,Technology,EMEA,CON-2001,https://www.clientcob.com,2025-11-19,Published
+ACC-1002,ClientCo C,Manufacturing,EMEA,CON-2002,https://www.clientcoc.com,2025-11-05,Not started
+ACC-1003,ClientCo D,Healthcare,EMEA,CON-2003,https://www.clientcod.com,2025-11-08,In progress
+ACC-1004,ClientCo E,Financial Services,EMEA,CON-2004,https://www.clientcoe.com,2025-11-24,Published
+ACC-1005,ClientCo F,Retail,APAC,CON-2005,https://www.clientcof.com,2025-11-07,Published
+ACC-1006,ClientCo G,Healthcare,EMEA,CON-2006,https://www.clientcog.com,2025-11-04,Not started
+ACC-1007,ClientCo H,Manufacturing,APAC,CON-2007,https://www.clientcoh.com,2025-11-13,Published
+ACC-1008,ClientCo I,Energy,APAC,CON-2008,https://www.clientcoi.com,2025-11-18,Published
+ACC-1009,ClientCo J,Retail,APAC,CON-2009,https://www.clientcoj.com,2025-11-13,In progress
+ACC-1010,ClientCo K,Technology,EMEA,CON-2010,https://www.clientcok.com,2025-11-20,In progress
+ACC-1011,ClientCo L,Financial Services,EMEA,CON-2011,https://www.clientcol.com,2025-11-14,Published

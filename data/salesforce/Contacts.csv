@@ -1,0 +1,13 @@
+ContactId,FirstName,LastName,Email,Phone,Title,AccountId,OptInMarketing,PreferredLanguage
+CON-2000,Riley,Rivera,riley.rivera@clientcoa.com,+46-79377370,CIO,ACC-1000,No,de
+CON-2001,Jordan,Chen,jordan.chen@clientcob.com,+46-71678856,Head of Compliance,ACC-1001,No,de
+CON-2002,Morgan,Martinez,morgan.martinez@clientcoc.com,+46-71148050,Sustainability Lead,ACC-1002,Yes,sv
+CON-2003,Jordan,Patel,jordan.patel@clientcod.com,+46-71498591,Head of Compliance,ACC-1003,No,de
+CON-2004,Riley,Kim,riley.kim@clientcoe.com,+46-75472528,CFO,ACC-1004,No,de
+CON-2005,Kai,Lee,kai.lee@clientcof.com,+46-71738720,Sustainability Lead,ACC-1005,Yes,de
+CON-2006,Emerson,Patel,emerson.patel@clientcog.com,+46-72584714,IT Director,ACC-1006,No,de
+CON-2007,Emerson,Brown,emerson.brown@clientcoh.com,+46-73817870,Head of Compliance,ACC-1007,Yes,en
+CON-2008,Alex,Rivera,alex.rivera@clientcoi.com,+46-76380746,CIO,ACC-1008,Yes,de
+CON-2009,Emerson,Rivera,emerson.rivera@clientcoj.com,+46-73787277,IT Director,ACC-1009,No,de
+CON-2010,Avery,Kim,avery.kim@clientcok.com,+46-74246413,CFO,ACC-1010,No,de
+CON-2011,Rowan,Chen,rowan.chen@clientcol.com,+46-79518801,Head of Compliance,ACC-1011,Yes,en
